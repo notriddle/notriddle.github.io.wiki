@@ -1,1 +1,5 @@
-Odd test case: [[Home\|Home]] `[[Home\|Home]]`
+Odd test case:
+
+[[test\|Home]]
+
+`[[test\|Home]]`
